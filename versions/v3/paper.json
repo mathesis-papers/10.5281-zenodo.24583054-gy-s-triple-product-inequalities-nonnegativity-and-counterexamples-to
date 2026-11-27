@@ -1,0 +1,66 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76802,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "925d876b3652911598ef23474a0fd8c2d5f332e51d9c1f1bc750ae295176d58f",
+      "sha256": "925d876b3652911598ef23474a0fd8c2d5f332e51d9c1f1bc750ae295176d58f"
+    },
+    "source": {
+      "bytes": 13286,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "91e17f6529d30d01616d54b2cf011ad68ad836b1e5b7454a402f7bc0e0d67762",
+      "sha256": "91e17f6529d30d01616d54b2cf011ad68ad836b1e5b7454a402f7bc0e0d67762"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Gy's dominance bijections (2026, Theorem 1.2, DOI 10.5281/zenodo.22960306) give coefficientwise nonnegativity of both triple-product differences for nonnegative, strongly q-log-concave inputs, but the coefficient log-concavity question (Gy, Integers 26 (2026), A108, Section 5, p. 16) has a negative answer for both differences. At adjacent indices, the inputs x_k=(k+a)(1+q+tq^2), a>0, give log-concave output coefficients exactly for 0<=t<=5/2. Adding any positive constant to all the inputs yields pairwise coprime counterexamples for every t>=5/2.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "lean_source": {
+      "revision": "b40e9bda5e0bbf3faa1874047f612e763c63a2b7",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/b40e9bda5e0bbf3faa1874047f612e763c63a2b7/D5/S3/Arith/PolynomialValues/GyC51Settlement.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76802,
+      "sha256": "925d876b3652911598ef23474a0fd8c2d5f332e51d9c1f1bc750ae295176d58f",
+      "url": "/api/v1/collected-papers/gy26c51-affine-coefficient-log-concavity/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-27T18:21:17.184515187Z",
+    "record": "gy26c51-affine-coefficient-log-concavity",
+    "repository_name": "gy26c51-affine-coefficient-log-concavity",
+    "source": {
+      "bytes": 13286,
+      "sha256": "91e17f6529d30d01616d54b2cf011ad68ad836b1e5b7454a402f7bc0e0d67762",
+      "url": "/api/v1/collected-papers/gy26c51-affine-coefficient-log-concavity/files/source?version=3"
+    },
+    "title": "Gy's triple-product inequalities: nonnegativity and counterexamples to coefficient log-concavity",
+    "versions": [
+      {
+        "previous_version": null,
+        "published_on": "2026-11-27T18:21:17.184515187Z",
+        "revision": "3",
+        "version": 3
+      }
+    ],
+    "work": "gy26c51-affine-coefficient-log-concavity"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "arithmetic": "exact rational sparse polynomial arithmetic; no floating point",
+  "symbolic_identities": [
+    "elementary affine scale",
+    "complete homogeneous affine scale",
+    "all nine quartic coefficients",
+    "four central determinant formulas",
+    "coefficient and determinant reflection identities"
+  ],
+  "finite_domain": {
+    "a": [
+      "1/2",
+      "1",
+      "3"
+    ],
+    "t": [
+      "0",
+      "1/2",
+      "1",
+      "2499/1000",
+      "5/2",
+      "2501/1000",
+      "3",
+      "5"
+    ],
+    "j": {
+      "min": 1,
+      "max": 16
+    },
+    "strong_pairs": "all integers 0 <= i <= r <= 20"
+  },
+  "family_cases": 384,
+  "strong_pair_cases": 5544,
+  "witness": {
+    "a": "1",
+    "t": "3",
+    "j": 1,
+    "scale": "10",
+    "coefficients": [
+      "10",
+      "40",
+      "180",
+      "400",
+      "910",
+      "1200",
+      "1620",
+      "1080",
+      "810"
+    ],
+    "first_determinant": "-200"
+  },
+  "coprime_finite_domain": {
+    "a": [
+      "1/2",
+      "1",
+      "3"
+    ],
+    "epsilon": [
+      "1/10",
+      "1",
+      "5"
+    ],
+    "t": [
+      "5/2",
+      "2501/1000",
+      "3",
+      "5"
+    ],
+    "j": {
+      "min": 1,
+      "max": 16
+    }
+  },
+  "coprime_family_cases": 576,
+  "coprime_witness": {
+    "a": "1",
+    "epsilon": "1",
+    "t": "3",
+    "j": 1,
+    "first_three_coefficients": [
+      21,
+      71,
+      302
+    ],
+    "first_determinant": -1301
+  },
+  "Stirling_nonnegativity": {
+    "indices": "all integers 1 <= j <= p <= n <= 6",
+    "case_counts": {
+      "ordinary": 56,
+      "type_B": 56
+    }
+  },
+  "coverage": "The symbolic identities support the written proof for all real parameters in its stated domain; finite tests independently evaluate the symmetric sums on the displayed rational domain."
+}

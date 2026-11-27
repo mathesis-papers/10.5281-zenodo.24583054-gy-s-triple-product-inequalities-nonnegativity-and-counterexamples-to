@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Gy's triple-product inequalities: nonnegativity and counterexamples to coefficient log-concavity"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-11-27"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/gy26c51-affine-coefficient-log-concavity?version=3"
+license: "CC-BY-4.0"
