@@ -5,13 +5,15 @@
 Gy's dominance bijections (2026, Theorem 1.2, DOI 10.5281/zenodo.22960306) give coefficientwise nonnegativity of both triple-product differences for nonnegative, strongly q-log-concave inputs, but the coefficient log-concavity question (Gy, Integers 26 (2026), A108, Section 5, p. 16) has a negative answer for both differences. At adjacent indices, the inputs x_k=(k+a)(1+q+tq^2), a>0, give log-concave output coefficients exactly for 0<=t<=5/2. Adding any positive constant to all the inputs yields pairwise coprime counterexamples for every t>=5/2.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.24583055](https://doi.org/10.5281/zenodo.24583055)
+- Concept DOI: [https://doi.org/10.5281/zenodo.24583054](https://doi.org/10.5281/zenodo.24583054)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [gy26c51-affine-coefficient-log-concavity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/gy26c51-affine-coefficient-log-concavity?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Gy's triple-product inequalities: nonnegativity and counterexamples to coefficient log-concavity. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/gy26c51-affine-coefficient-log-concavity?version=3
+Haobo Ma, Wenlin Zhang (2026). Gy's triple-product inequalities: nonnegativity and counterexamples to coefficient log-concavity. Mathesis, version 3. https://doi.org/10.5281/zenodo.24583055
 
 ## Statement progress
 

@@ -28,9 +28,9 @@
         "name": "Wenlin Zhang"
       }
     ],
-    "concept_doi": null,
+    "concept_doi": "10.5281/zenodo.24583054",
     "current_version": 3,
-    "doi": null,
+    "doi": "10.5281/zenodo.24583055",
     "lean_source": {
       "revision": "b40e9bda5e0bbf3faa1874047f612e763c63a2b7",
       "url": "https://github.com/the-omega-institute/trureturing/blob/b40e9bda5e0bbf3faa1874047f612e763c63a2b7/D5/S3/Arith/PolynomialValues/GyC51Settlement.lean"
