@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24583054",
     "current_version": 3,
     "doi": "10.5281/zenodo.24583055",
+    "kind": "note",
     "lean_source": {
       "revision": "b40e9bda5e0bbf3faa1874047f612e763c63a2b7",
       "url": "https://github.com/the-omega-institute/trureturing/blob/b40e9bda5e0bbf3faa1874047f612e763c63a2b7/D5/S3/Arith/PolynomialValues/GyC51Settlement.lean"
@@ -55,10 +56,12 @@
     "title": "Gy's triple-product inequalities: nonnegativity and counterexamples to coefficient log-concavity",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-27T18:21:17.184515187Z",
         "revision": "3",
-        "version": 3
+        "version": 3,
+        "version_label": null
       }
     ],
     "work": "gy26c51-affine-coefficient-log-concavity"
