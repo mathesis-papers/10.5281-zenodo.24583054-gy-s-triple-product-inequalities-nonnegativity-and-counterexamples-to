@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "gy26c51-affine-coefficient-log-concavity",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/gy26c51-affine-coefficient-log-concavity",
-  "site_url": "https://papers.trureturing.org/gy26c51-affine-coefficient-log-concavity/",
   "doi": "10.5281/zenodo.24583055",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/gy26c51-affine-coefficient-log-concavity",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/gy26c51-affine-coefficient-log-concavity/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "gy26c51-affine-coefficient-log-concavity"
 }
